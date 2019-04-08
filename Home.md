@@ -6,4 +6,4 @@
 chromeでしか動作しません。
 
 ### 診断結果
-[こちら](Results)
+[こちら](https://github.com/yamashita07/assessment/blob/gh-pages/assessment.js)
